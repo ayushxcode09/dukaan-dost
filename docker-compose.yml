@@ -1,0 +1,7 @@
+services:
+  dukaan-dost:
+    build: .
+    image: dukaan-dost:latest
+    ports:
+      - "8080:80"
+    restart: unless-stopped
